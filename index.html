@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Enhanced HTML5 Page & Form</title>
+    </head>
+    <body>
+        <header>
+            <h1>Welcome to Ruth's page</h1>
+            <p>This page shows lists, table, media, and dynamic HTML5 form</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Top 5 HTML% fearures</h2>
+                <ol>
+                    <li>Semantic Elements</li>
+                    <li>Audio and Video</li>
+                    <li>Form Enhancment</li>
+                    <li>Local Storage</li>
+                    <li>Canvas and SVG</li>
+                </ol>
+
+                <h3>Form Input Types</h3>
+                <ul>
+                    <li>Text</li>
+                    <li>Email</li>
+                    <li>Date</li>
+                    <li>Range</li>
+                    <li>Checkbox</li>
+                </ul>
+            </section>
+
+            <section>
+                <table border="1" cellpadding="8" cellspacing="8">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Subject</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>10:00 am-12:00am</td>
+                            <td>Maths</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>5:00 pm-7:00pm</td>
+                            <td>Computer basics</td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>3:00pm-6:00pm</td>
+                            <td>Physics</td>
+                        </tr>
+
+                    </tbody>
+                    </table>
+
+                    <section>
+                        <h2>Watch an Intro Video</h2>
+                        <video controls width="400">
+                            <source src="intro.mp4" type="video/mp4"/>
+                            Your browser does not support the video tag
+                        </video>
+
+                        <h3>Listen to Sample Audio</h3>
+                        <audio controls>
+                            <source src="sample.mp3" type="audio/mpeg"/>
+                            Your browser does not support the video tag
+
+                        </audio>
+                    </section>
+
+                    <section>
+                        <h2>Contact Me</h2>
+                        <form action="#" method="post" aria-label="Contact-Form">
+                            <fieldset>
+                                <legend>Basic Info</legend>
+
+                                <label for="name">Full Name:</label>
+                                <input type="name" id="name" name="name" required minlength="3"><br /><br />
+
+                                <label for="email">Email Address:</label>
+                                <input type="email" id="email" name="email" placeholder="eg. you@example.com" required autocomplete="email"><br /><br />
+
+                                <label for="phone">Phone Number:</label>
+                                <input type="tel" id="phone" name="phone" pattern="^\+?\d{9,15}$" placeholder="+2519XXXXXXXXX" required maxlength="14"><br /><br />
+
+                                <label for="dob">Date of Birth:</label>
+                                <input type="date" id="dob" name="dob" required/><br /><br />
+
+                                <label for="website">Your Website(optional):</label>
+                                <input type="url" id="website" name="website" placeholder="https://yourwebsite.com"/><br /><br />
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Preference</legend>
+                                <label for="subject">Subject:</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">---Choose a subject---</option>
+                                    <option value="tutoring">Maths</option>
+                                    <option value="project">Collab with me</option>
+                                    <option value="feedback">Website Feedback</option>
+                                </select><br /><br />
+
+
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Your Message</legend>
+                                <label for="message">Message:</label><br />
+                                <textarea id="message" name="message" rows="5" placeholder="Type your feedback here..."></textarea><br /><br />
+
+                                <label for="rating">How satisfied are you:</label>
+                                <input type="range" id="rating" name="rating" min="1" max="10"><br /><br />
+                            </fieldset>
+
+                            <label>
+                                <input type="checkbox" name="confirm" required/>
+                                I confirm the information provided is accurate
+                            </label><br /><br />
+
+                            <button type="submit">Send Message</button>
+                        
+
+                        </form>
+                    </section>
+                
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 Ruth Seifu. All Rights Reserved.</p>
+        </footer>
+    </body>
+    
+</html>
